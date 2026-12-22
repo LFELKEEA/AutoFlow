@@ -10,7 +10,7 @@
 
 1. 在 [GitHub Releases](https://github.com/LFELKEEA/AutoFlow/releases) 下载 `AutoFlow-Setup-1.0.0.exe`。
 2. 双击安装。安装目录可以自己选择，**默认 `D:\AutoFlow`**；没有 D 盘时自动改用当前用户的程序目录。
-3. 安装包**内置 Python 3.15 + Tk 运行时**，不需要另外安装 Python，所有运行依赖都在应用文件夹里。
+3. 安装包**内置独立的 Python + Tk 运行时**，不需要另外安装 Python，所有运行依赖都在应用文件夹里。
 4. 安装完成后，从开始菜单或桌面快捷方式启动「AutoFlow」。
 
 系统要求：Windows 10/11 64 位，系统自带 Microsoft Edge。
