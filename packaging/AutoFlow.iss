@@ -28,8 +28,8 @@ UninstallDisplayName=AutoFlow 浏览器流程自动化
 Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern
-ArchitecturesAllowed=x64
-ArchitecturesInstallIn64BitMode=x64
+ArchitecturesAllowed=x64compatible
+ArchitecturesInstallIn64BitMode=x64compatible
 MinVersion=10.0
 AppMutex=Local\AutoFlow_SingleInstance_v1
 CloseApplications=yes
@@ -40,11 +40,11 @@ VersionInfoDescription=AutoFlow 安装程序
 VersionInfoCompany=AutoFlow
 
 [Languages]
-Name: "zh"; MessagesFile: "compiler:Languages\ChineseSimplified.isl"
+Name: "zh"; MessagesFile: "ChineseSimplified.isl"
 Name: "en"; MessagesFile: "compiler:Default.isl"
 
 [Tasks]
-Name: "desktopicon"; Description: "创建桌面快捷方式"; GroupDescription: "附加任务："; Flags: unchecked
+Name: "desktopicon"; Description: "创建桌面快捷方式"; GroupDescription: "附加任务："
 
 [Files]
 Source: "..\build\payload\config.json"; DestDir: "{app}"; Flags: onlyifdoesntexist uninsneveruninstall

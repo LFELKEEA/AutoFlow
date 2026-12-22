@@ -11,7 +11,7 @@
 1. 在 [GitHub Releases](https://github.com/LFELKEEA/AutoFlow/releases) 下载 `AutoFlow-Setup-1.0.0.exe`。
 2. 双击安装。安装目录可以自己选择，**默认 `D:\AutoFlow`**；没有 D 盘时自动改用当前用户的程序目录。
 3. 安装包**内置独立的 Python + Tk 运行时**，不需要另外安装 Python，所有运行依赖都在应用文件夹里。
-4. 安装完成后，从开始菜单或桌面快捷方式启动「AutoFlow」。
+4. 安装完成后，开始菜单和桌面都会有「AutoFlow」快捷方式（桌面图标默认创建，可在安装向导里取消）。
 
 系统要求：Windows 10/11 64 位，系统自带 Microsoft Edge。
 安装包未做代码签名，首次运行时 Windows 可能弹出 SmartScreen 提示，点「更多信息 → 仍要运行」即可。
@@ -221,7 +221,7 @@ AutoFlow/
 ## 构建安装包
 
 安装包会把应用源码、示例流程和便携 Python 运行时一起打进去，用户机器上不需要预装 Python。
-构建环境需要 Windows 64 位、Python 3.10+，以及 [Inno Setup 6](https://jrsoftware.org/isinfo.php)。
+构建环境需要 Windows 64 位、Python 3.10+，以及 [Inno Setup 6.5+ 或 7](https://jrsoftware.org/isinfo.php)。
 
 ```
 python packaging/build_runtime.py --out build/runtime   # 单独提取便携运行时（可选）

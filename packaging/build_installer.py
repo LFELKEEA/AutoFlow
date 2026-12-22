@@ -4,11 +4,15 @@
 用法：
     python packaging/build_installer.py
 
-Inno Setup 6 的 ISCC.exe 查找顺序：
+Inno Setup 的 ISCC.exe 查找顺序：
     1. 环境变量 INNO_SETUP_ISCC
-    2. D:\\developer\\InnoSetup6\\app\\ISCC.exe
-    3. C:\\Program Files (x86)\\Inno Setup 6\\ISCC.exe
-    4. C:\\Program Files\\Inno Setup 6\\ISCC.exe
+    2. D:\\developer\\InnoSetup7\\ISCC.exe
+    3. D:\\developer\\InnoSetup6\\app\\ISCC.exe
+    4. C:\\Program Files (x86)\\Inno Setup 7\\ISCC.exe
+    5. C:\\Program Files\\Inno Setup 7\\ISCC.exe
+    6. C:\\Program Files (x86)\\Inno Setup 6\\ISCC.exe
+    7. C:\\Program Files\\Inno Setup 6\\ISCC.exe
+    8. C:\\InnoSetup7\\ISCC.exe（CI 安装位置）
 """
 
 import os
@@ -27,9 +31,13 @@ ISS = os.path.join(HERE, "AutoFlow.iss")
 
 CANDIDATES = [
     os.environ.get("INNO_SETUP_ISCC", ""),
+    r"D:\developer\InnoSetup7\ISCC.exe",
     r"D:\developer\InnoSetup6\app\ISCC.exe",
+    r"C:\Program Files (x86)\Inno Setup 7\ISCC.exe",
+    r"C:\Program Files\Inno Setup 7\ISCC.exe",
     r"C:\Program Files (x86)\Inno Setup 6\ISCC.exe",
     r"C:\Program Files\Inno Setup 6\ISCC.exe",
+    r"C:\InnoSetup7\ISCC.exe",
 ]
 
 
