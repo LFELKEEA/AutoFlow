@@ -21,6 +21,12 @@ import sys
 import sysconfig
 import zipfile
 
+try:
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except AttributeError:
+    pass
+
 
 EXCLUDE_LIB_DIRS = {
     "site-packages",
