@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+data/
+logs/
+screenshots/
+*.log
+
+# 本地诊断脚本与临时产物
+_framecheck*.py
+_realclick_test.py
+_liveprobe.py
+_tabdiag*.py
+_shot_test.py
+_traydiag*
+_screencap.ps1
+_traylive.py
+_full.png
+_tray_crop.png
+_iconsnap/

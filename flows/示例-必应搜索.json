@@ -1,0 +1,14 @@
+{
+  "name": "示例-必应搜索",
+  "steps": [
+    {
+      "type": "delay",
+      "ms": "120000"
+    },
+    {
+      "type": "click",
+      "target": "#form1 > div:nth-of-type(3) > ul:nth-of-type(3) > li:nth-of-type(3) > a",
+      "match": "css"
+    }
+  ]
+}

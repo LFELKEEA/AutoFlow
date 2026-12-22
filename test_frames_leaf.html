@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AutoFlow 内层 iframe</title>
+<style>
+  body { margin: 0; padding: 10px; font-family: "Microsoft YaHei UI", sans-serif; }
+  button { font-size: 14px; padding: 6px 14px; }
+  input { display: block; margin-top: 10px; width: 180px; padding: 4px; }
+  #deepOut { margin-top: 10px; color: #0a7f45; }
+</style>
+</head>
+<body>
+  <button id="deepBtn" onclick="document.getElementById('deepOut').textContent = '内层按钮已点击'">内层按钮</button>
+  <input id="deepInput" placeholder="内层输入框">
+  <div id="deepOut"></div>
+</body>
+</html>

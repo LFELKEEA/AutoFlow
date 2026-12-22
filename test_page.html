@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>AutoFlow 测试页</title>
+<style>
+  body { font-family: "Microsoft YaHei UI", system-ui, sans-serif; margin: 48px; color: #222; }
+  h1 { font-size: 26px; }
+  input { font-size: 18px; padding: 8px; width: 360px; border: 1px solid #bbb; border-radius: 6px; }
+  button { font-size: 18px; padding: 8px 24px; border: none; border-radius: 6px; background: #1677ff; color: #fff; cursor: pointer; }
+  button:hover { background: #0e5fd6; }
+  #out { margin-top: 24px; font-size: 18px; color: #0a7f45; }
+  #late { color: #888; }
+</style>
+</head>
+<body>
+  <h1>AutoFlow 测试页</h1>
+  <p><label>输入：</label><br><input id="q" placeholder="在这里输入文字"></p>
+  <p><button id="go">提交</button></p>
+  <div id="out">（尚未提交）</div>
+  <p id="late">等待脚本更新…</p>
+  <p><a id="newtab" href="test_page.html" target="_blank">在新标签页打开此页</a></p>
+  <script>
+    setTimeout(function () {
+      document.getElementById('late').textContent = '延时完成：' + new Date().toLocaleTimeString();
+    }, 800);
+    document.getElementById('go').onclick = function () {
+      document.getElementById('out').textContent = '已提交：' + document.getElementById('q').value;
+    };
+  </script>
+</body>
+</html>

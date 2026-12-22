@@ -1,0 +1,9 @@
+{
+  "port": 9333,
+  "show_window": true,
+  "close_after_run": false,
+  "close_to_tray": true,
+  "edge_path": "",
+  "loop_count": 1,
+  "loop_delay": 3
+}

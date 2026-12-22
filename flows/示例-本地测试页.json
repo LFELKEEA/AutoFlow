@@ -1,0 +1,42 @@
+{
+  "name": "示例-本地测试页",
+  "steps": [
+    {
+      "type": "nav",
+      "url": "file:///{{APP_DIR}}/test_page.html"
+    },
+    {
+      "type": "wait",
+      "target": "#q",
+      "match": "css",
+      "timeout": "10"
+    },
+    {
+      "type": "fill",
+      "target": "#q",
+      "match": "css",
+      "text": "你好，AutoFlow！{{time}}"
+    },
+    {
+      "type": "delay",
+      "ms": "300"
+    },
+    {
+      "type": "click",
+      "target": "提交",
+      "match": "text"
+    },
+    {
+      "type": "delay",
+      "ms": "300"
+    },
+    {
+      "type": "js",
+      "code": "document.getElementById('out').textContent"
+    },
+    {
+      "type": "screenshot",
+      "name": "本地测试"
+    }
+  ]
+}
